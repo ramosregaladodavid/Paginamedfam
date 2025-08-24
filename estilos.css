@@ -26,9 +26,13 @@ footer{
 }
 .imagen-f{
 display: block;
-margin-left: auto;
-margin-right: auto;
+max-width: 100%;
+height: auto;
+margin: 0 auto;
 }
 li{
     text-align: left;
+}
+footer a{
+    color: cyan;
 }

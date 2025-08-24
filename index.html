@@ -7,12 +7,29 @@
 </head>
 <body>
     <header>
-<img src="imagenes/9753361 (1).jpg" alt="Logo">
+        <img src="imagenes/9753361 (1).jpg" alt="Logo">
 <nav>
     <a href="index2.html">Inicio</a>
     <a href="servicios.html">Servicios</a>
     <a href="contacto.html">Contacto</a>
 </nav>
+<form action="buscar.html" method="get" id="buscador">
+    <input type="text" name="q" placeholder="Buscar...">
+    <button type="submit">Buscar</button>
+</form>
+<div id="cambio-idioma">
+<button onclick="cambiarIdioma('es')">ES</button>
+<BUtton onclick="cambiarIdioma('en')">EN</BUtton>
+</div>
+<script>
+    function cambiarIdioma(idioma){
+        if(idioma==='en'){
+            alert('Aquí cambias el idioma a inglés');
+        }else if(idioma==='es'){
+alert('Aquí volverías al idioma español');
+        }
+    }
+</script>
     </header>
     <main>
 <h1>Bienvenidos</h1>
